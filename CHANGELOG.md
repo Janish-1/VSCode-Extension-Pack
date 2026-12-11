@@ -4,6 +4,6 @@ All notable changes to the "allessentials" extension pack will be documented in 
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
-## [Unreleased]
+## [1.3.0] - 2026-12-11
 
-- Initial release
+- Curated the pack around core language, web, database, and project-format tooling.

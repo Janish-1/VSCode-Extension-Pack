@@ -1,9 +1,9 @@
 {
   "name": "allessentials",
   "displayName": "Essentials Pack",
-  "description": "A curated, AI-free pack of developer essentials: Git, web, Python, Java, PHP/Laravel, .NET, Go, Rust, C/C++, databases, containers and DevOps.",
+  "description": "A curated, AI-free core pack for Git, web development, popular language tooling, databases and common project formats.",
   "publisher": "JanishPancholi",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.100.0"
@@ -15,85 +15,48 @@
     "essentials",
     "extension pack",
     "git",
-    "python",
-    "java",
-    "php",
-    "web"
+    "web",
+    "database",
+    "developer tools"
   ],
   "extensionPack": [
     "eamodio.gitlens",
-    "mhutchie.git-graph",
     "codezombiech.gitignore",
-
     "editorconfig.editorconfig",
     "usernamehw.errorlens",
     "streetsidesoftware.code-spell-checker",
     "christian-kohler.path-intellisense",
-    "gruntfuggly.todo-tree",
-    "formulahendry.code-runner",
     "humao.rest-client",
-
     "esbenp.prettier-vscode",
     "dbaeumer.vscode-eslint",
     "ritwickdey.LiveServer",
     "ecmel.vscode-html-css",
-    "pranaygp.vscode-css-peek",
+    "formulahendry.auto-rename-tag",
     "bradlc.vscode-tailwindcss",
     "Vue.volar",
     "svelte.svelte-vscode",
-
     "yzhang.markdown-all-in-one",
     "DavidAnson.vscode-markdownlint",
-    "bierner.markdown-mermaid",
     "redhat.vscode-yaml",
     "tamasfe.even-better-toml",
-
-    "ms-vscode-remote.remote-ssh",
-    "ms-vscode-remote.remote-wsl",
-    "ms-vscode-remote.remote-containers",
-
     "ms-python.python",
     "charliermarsh.ruff",
-    "ms-toolsai.jupyter",
-    "KevinRose.vsc-python-indent",
-    "njpwerner.autodocstring",
-    "batisteo.vscode-django",
-
     "vscjava.vscode-java-pack",
-
     "bmewburn.vscode-intelephense-client",
     "xdebug.php-debug",
-    "junstyle.php-cs-fixer",
-    "neilbrayfield.php-docblocker",
-    "mehedidracula.php-namespace-resolver",
     "laravel.vscode-laravel",
-    "ryannaddy.laravel-artisan",
     "shufo.vscode-blade-formatter",
-
     "ms-dotnettools.csdevkit",
-
     "golang.go",
     "rust-lang.rust-analyzer",
     "fwcd.kotlin",
-    "sswg.swift-lang",
-
     "llvm-vs-code-extensions.vscode-clangd",
     "ms-vscode.cmake-tools",
-    "ms-vscode.makefile-tools",
-
     "ms-mssql.mssql",
     "ms-ossdata.vscode-pgsql",
-    "mtxr.sqltools",
     "cweijan.vscode-database-client2",
     "mongodb.mongodb-vscode",
     "ms-azuretools.vscode-cosmosdb",
-    "prisma.prisma",
-
-    "ms-azuretools.vscode-containers",
-    "ms-kubernetes-tools.vscode-kubernetes-tools",
-    "hashicorp.terraform",
-    "redhat.ansible",
-    "timonwong.shellcheck",
-    "foxundermoon.shell-format"
+    "prisma.prisma"
   ]
 }
